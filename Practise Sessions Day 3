@@ -1,0 +1,26 @@
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+height = float(input("Enter your height: "))
+is_student = True
+
+print("Name:", name)
+print("Age:", age)
+print("Height:", height)
+print("Student:", is_student)
+
+print(type(name))
+print(type(age))
+print(type(height))
+print(type(is_student))
+name = input("Enter student name: ")
+
+mark1 = int(input("Enter mark 1: "))
+mark2 = int(input("Enter mark 2: "))
+mark3 = int(input("Enter mark 3: "))
+
+total = mark1 + mark2 + mark3
+average = total / 3
+
+print("Student:", name)
+print("Total Marks:", total)
+print("Average:", average)

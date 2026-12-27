@@ -1,0 +1,25 @@
+name = "Anushka"
+age = 20
+department = "CSE"
+mark = 95.5
+passed = True
+
+print("Name:", name)
+print("Age:", age)
+print("Department:", department)
+print("Mark:", mark)
+print("Passed:", passed)
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+print("Addition:", a + b)
+print("Subtraction:", a - b)
+print("Multiplication:", a * b)
+print("Division:", a / b)
+age = int(input("Enter your age: "))
+
+if age >= 18:
+    print("Eligible to vote")
+else:
+    print("Not eligible to vote")
